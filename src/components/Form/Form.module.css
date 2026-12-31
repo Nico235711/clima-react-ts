@@ -1,0 +1,49 @@
+.form {
+  width: 50rem;
+  background-color: transparent;
+  backdrop-filter: blur(1.2rem);
+  border-radius: 1rem;
+  padding: 2rem;
+  color: var(--primary);
+  border: .2rem solid #e3d4d44c;
+}
+
+.field {
+  margin-bottom: 2rem;
+  label {
+    display: block;
+    margin-bottom: 1rem;
+    font-size: 1.8rem;
+    font-weight: bold;
+  }
+
+  select, input {
+    width: 100%;
+    padding: 1rem;
+    border: .2rem solid var(--white);
+    background-color: transparent;
+    color: var(--white);
+    outline: none;
+    font-size: 1.8rem;
+
+    option {
+      color: #000;
+    }
+  }
+}
+
+.btn-search {
+  width: 100%;
+  background-color: var(--primary);
+  border: .2rem solid var(--primary);
+  color: var(--white);
+  padding: 1rem 0;
+  font-size: 1.8rem;
+  font-weight: bold;
+  transition: all .3s;
+
+  &:hover {
+    background-color: #885d11;
+    border: .2rem solid #885d11;
+  }
+}
