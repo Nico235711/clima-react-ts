@@ -7,16 +7,21 @@
 }
 
 .container {
-  width: min(95%, 100rem);
+  width: 95%;
+  max-width: 100rem;
   margin: 0 auto;
   margin-top: 2rem;
 }
 
-@media (width >= 768px) {
+@media (width >= 912px) {
   .container {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: center;
     gap: 3rem;
+  }
+
+  .container > * {
+    justify-self: center;
   }
 }

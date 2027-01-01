@@ -18,6 +18,7 @@ body {
   font-size: 1.6rem;
   background-image: url(/bg_clima.jpg);
   background-size: cover;
-  height: 100svh;
+  background-repeat: no-repeat;
+  height: 100dvh;
   color: var(--white);
 }

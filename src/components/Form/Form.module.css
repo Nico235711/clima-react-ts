@@ -1,5 +1,6 @@
 .form {
-  width: 50rem;
+  width: min(50rem, 100%);
+  margin: 0 auto;
   background-color: transparent;
   backdrop-filter: blur(1.2rem);
   border-radius: 1rem;
